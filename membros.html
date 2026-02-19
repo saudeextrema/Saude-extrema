@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Área de Membros - Saúde Extrema</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+<div class="container">
+
+<h1 class="logo">
+Saúde Extrema - Área de Membros
+</h1>
+
+<button onclick="logout()" class="btn">
+Sair
+</button>
+
+</div>
+
+</header>
+
+<!-- CONTEUDO -->
+
+<section class="modulos">
+
+<div class="container">
+
+<h2>
+Bem-vindo ao curso Saúde Extrema
+</h2>
+
+<p>
+Assista aos módulos abaixo:
+</p>
+
+<!-- MODULO 1 -->
+
+<div class="modulo">
+
+<h3>
+Módulo 1 - Introdução ao Método
+</h3>
+
+<p>
+Neste módulo você entenderá os fundamentos do emagrecimento.
+</p>
+
+<video controls controlsList="nodownload">
+
+<source src="videos/modulo1.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<!-- MODULO 2 -->
+
+<div class="modulo">
+
+<h3>
+Módulo 2 - Acelerando o metabolismo
+</h3>
+
+<p>
+Aprenda a aumentar sua queima de gordura.
+</p>
+
+<video controls controlsList="nodownload">
+
+<source src="videos/modulo2.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<!-- MODULO 3 -->
+
+<div class="modulo">
+
+<h3>
+Módulo 3 - Plano completo
+</h3>
+
+<p>
+Aplicação prática do método.
+</p>
+
+<video controls controlsList="nodownload">
+
+<source src="videos/modulo3.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<!-- MODULO 4 -->
+
+<div class="modulo">
+
+<h3>
+Módulo 4 - Estratégia avançada
+</h3>
+
+<p>
+Estratégias extras para resultados rápidos.
+</p>
+
+<video controls controlsList="nodownload">
+
+<source src="videos/modulo4.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<!-- MODULO 5 -->
+
+<div class="modulo">
+
+<h3>
+Módulo 5 - Manutenção
+</h3>
+
+<p>
+Como manter os resultados.
+</p>
+
+<video controls controlsList="nodownload">
+
+<source src="videos/modulo5.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>
+© 2026 Saúde Extrema
+</p>
+
+</footer>
+
+<script>
+
+/* PROTEÇÃO BASICA */
+
+if(localStorage.getItem("logado")!="sim"){
+
+alert("Faça login primeiro");
+
+window.location.href="index.html";
+
+}
+
+/* LOGOUT */
+
+function logout(){
+
+localStorage.removeItem("logado");
+
+window.location.href="index.html";
+
+}
+
+/* BLOQUEAR BOTÃO DIREITO */
+
+document.addEventListener("contextmenu", e=>e.preventDefault());
+
+/* BLOQUEAR F12 */
+
+document.addEventListener("keydown", function(e){
+
+if(e.key==="F12"){
+
+e.preventDefault();
+
+}
+
+});
+
+</script>
+
+</body>
+
+</html>
